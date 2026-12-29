@@ -18,7 +18,7 @@
 
     <properties>
         <java.version>25</java.version>
-        <org.mapstruct.version>1.6.3</org.mapstruct.version>
+        <org.mapstruct.version>1.7.0</org.mapstruct.version>
         <package.name>com.lauro.correia.reactive</package.name>
         <openapi.generator.version>7.28.0</openapi.generator.version>
         <swagger-annotations.version>3.0.0</swagger-annotations.version>
